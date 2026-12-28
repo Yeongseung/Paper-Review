@@ -4,7 +4,7 @@
 This paper seems to be about system identification from video. As my understanding for now, By providing known equations, the model learns to focus on physically meaningful information from images and estimate constants in those equations, without explicit labeling.
 
 
-I decided to review the paper to learn how equations can be incorporated as prior knowledge and how they can provide a learning objective without explicitly labeled images.
+I review the paper to learn how equations can be incorporated as prior knowledge and how they can provide a learning objective without explicitly labeled images.
 ## Reading Notes
 > Moreover, we remove the need for frame prediction by implementing a KL-divergence-based loss function in the latent space, which avoids convergence to trivial solutions and reduces model size and compute.
 >
