@@ -16,4 +16,10 @@ Collection of research paper reviews.
 | Year | Paper | Venue | Type | Review |
 |:---:|---|---|:---:|:---:|
 | 2025 | Learning Physics From Video: Unsupervised Physical Parameter Estimation for Continuous Dynamical Systems [[arxiv]](https://arxiv.org/abs/2410.01376) | CVPR | Conference | [Review](./papers/2023_Learning_Physics_From_Video/) |
-| 2020 | Discovering Symbolic Models from Deep Learning with Inductive Biases | NeurIPS | Conference | [Review](./papers/2020_Discovering_Symbolic_Models/) |
+
+## Review Format
+| Section | Content |
+|---|---|
+Initial Thoughts | Why I review this paper?, What am I interested in?
+Reading Notes | Understood content, formula, Thoughts, ...
+Takeaways | Things that I'd like to remember
