@@ -16,13 +16,16 @@ $$
 (I_{t-1}, I_t)
 \xrightarrow{\text{Encoder}}
 (z_{t-1}, z_t)
+
 \xrightarrow{\text{Known equation}}
 \hat{z}_{t+1}
+
 \xrightarrow{\text{Decoder}}
 \hat{I}_{t+1}
 $$
  
 The loss would be something like: 
+
 $$
 \mathcal{L}=\text{MSE}(\hat{I}_{t+1}, I_{t+1})
 $$
@@ -32,6 +35,7 @@ Their approach might look like "Image($I_{t-1},I_{t}$) -> MLP(Encoder) -> $z_{t-
 and Image($I_{t+1}$) -> MLP(Encoder) -> $z_{t+1}$
 
 The Loss would be
+
 $$
 \mathcal{L}=\text{MSE}(\hat{z}_{t+1},z_{t+1})
 $$
