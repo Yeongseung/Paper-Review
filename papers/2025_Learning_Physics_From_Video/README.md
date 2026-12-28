@@ -28,6 +28,6 @@ $$
 \mathcal{L}=\text{MSE}(\hat{z}_{t+1},z_{t+1})
 $$
 
-In the second architecture, the encoder could learn to output only zeros, for example. To prevent this, the authors introduce KL divergence. In contrast, the first architecture can naturally avoid such trivial solutions because it has to reconstruct different images.
+In the second architecture, the encoder could learn to output only zeros, for example. To prevent this, the authors use KL divergence. In contrast, the first architecture can naturally avoid such trivial solutions because it has to reconstruct different images.
 ## Takeaways
 
