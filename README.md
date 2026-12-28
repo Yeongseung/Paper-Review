@@ -20,6 +20,6 @@ Collection of research paper reviews.
 ## Review Format
 | Section | Content |
 |---|---|
-Initial Thoughts | Why I review this paper?, What am I interested in?
-Reading Notes | Understood content, formula, Thoughts, ...
-Takeaways | Things that I'd like to remember
+Initial Thoughts | Why I chose this paper and what I hope to learn
+Reading Notes | My understanding of the paper, key equations, and personal thoughts
+Takeaways | Key insights I'd like to remember
