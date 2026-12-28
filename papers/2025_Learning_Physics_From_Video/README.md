@@ -29,9 +29,20 @@ $$
 $$
 
 Their approach might look like 
-"Image($I_{t-1},I_{t}$) -> MLP(Encoder) -> $z_{t-1},z_{t}$ -> known equation -> $\hat{z}_{t+1}$
 
-and Image($I_{t+1}$) -> MLP(Encoder) -> $z_{t+1}$
+$$
+(I_{t-1}, I_t)
+\xrightarrow{\text{Encoder}}
+(z_{t-1}, z_t)
+\xrightarrow{\text{Known equation}}
+\hat{z}_{t+1}
+$$
+
+$$
+I_{t+1}
+\xrightarrow{\text{Encoder}}
+z_{t+1}
+$$
 
 The Loss would be
 
