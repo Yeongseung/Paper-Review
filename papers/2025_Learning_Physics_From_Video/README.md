@@ -12,7 +12,15 @@ I review the paper to learn how equations can be incorporated as prior knowledge
 
 I think the authors might be referring to a conventional approach like this:
 
- "Images($I_{t-1}$, $I_{t}$) -> MLP1(Encoder) -> $(z_{t-1}$, $z_{t})$ -> known equation -> $\hat{z}_{t+1}$ -> MLP2(Decoder) -> Image($\hat{I}_{t+1}$)"
+$$
+(I_{t-1}, I_t)
+\xrightarrow{\text{Encoder}}
+(z_{t-1}, z_t)
+\xrightarrow{\text{Known equation}}
+\hat{z}_{t+1}
+\xrightarrow{\text{Decoder}}
+\hat{I}_{t+1}
+$$
  
 The loss would be something like: 
 $$
